@@ -5,7 +5,7 @@ permalink: /ppie/
 author_profile: true
 ---
 
-## PPIE Materials for AI literacy 
+## PPIE Materials for critical AI literacy 
 Much of my worked is centred around working with members of the public on AI topics, co-creating educational materials around AI, and thinking about critical AI literacy. Below are some useful resources I have used in different public and patient involvement and engagement (PPIE) groups to prompt discussion around AI and to grow critical AI literacy. 
 
 **Animations**
@@ -13,6 +13,8 @@ Much of my worked is centred around working with members of the public on AI top
 [What is Artificial Intelligence](https://www.youtube.com/watch?v=N4NZoTW8ekY&ab_channel=DepartmentofSurgeryandCancer) This is a short animation co-produced with PPIE contributors to help explain what AI is, in simple and easy to understand language. The animation is available in English. I find all the resources co-created by the NIHR Imperial BRC useful, you can check them out [here](https://imperialbrc.nihr.ac.uk/2023/06/26/navigating-digital-health-a-guide-to-data-and-artificial-intelligence-in-healthcare/).
 
 [Understanding Patient Data](https://understandingpatientdata.org.uk/introducing-patient-data) This is series of well made and well researched animations explaining patient health data in the UK. 
+
+[What are LLMs?](https://www.youtube.com/watch?v=SkVpVIWEkKs&list=PL8anXztbvoE-G3bcq2R3wOeokFk83aWb2) Available in English and Bengali. These animations were co-designed with PPIE contributors to explain what LLMs are, and a second animation in the series explores how LLMs are used in healthcare and research. These animations use an analogy of a factory to explain the probablistic nature of LLMs and how these systems create words and sentences.
 
 **Facial Recognition:** 
 
