@@ -27,7 +27,9 @@ Gold, N., Yau, A., Rigby, B., Dyke, C., **Remfry, E.A.** and Chadborn, T., 2021.
 
 ## Accepted Conference Papers/Posters
 
-**Elizabeth Remfry and Rafael Henkin** (2025). Interoperability of standardised electronichealthcare records facilitates transfer learning. International Conference on Artificial Intelligence in Healthcare.
+**Elizabeth Remfry**and Rafael Henkin (2025). Interoperability of standardised electronichealthcare records facilitates transfer learning. International Conference on Artificial Intelligence in Healthcare.
+
+Orazumbekova, B.^, **Remfry, E.^**, Henkin, R., Barnes, M. R., and Mathur, R. Sex differences in risk factors for micro- and macro-vascular complications in early and usual onset Type 2 Diabetes. European Association for the Study of Diabetes (EASD). 2025.
 
 **Elizabeth Remfry**, Jaya Chaturvedi, Sarah Markham, Elizabeth Ford and Mel Ramasawmy (2025). Co-design of an Animated Video to Explain Large Language Models and Their Use in Research. 8th Healthcare Text Analytics Conference. WINNER OF BEST POSTER.
 
@@ -38,5 +40,7 @@ Gold, N., Yau, A., Rigby, B., Dyke, C., **Remfry, E.A.** and Chadborn, T., 2021.
 ## Under review
 
 Henkin, R.^, **Remfry, E.^**, Reynolds, D.J., Clinch, M. and Barnes, M.R., 2024. Investigating Collaborative Data Practices: a Case Study on Artificial Intelligence for Healthcare Research. arXiv preprint arXiv:2311.18424v2 
+
+**Remfry, E.^**, Tomba, G.^, Barnes, M. R., Chakraborti, T., Mitra, R., Banerji, C. R. S., & Greshake Tzovaras, B. 2025. Human-in-the-loop systems are central to patient trust in clinical AI: Patient and public perspectives on the fairness of AI in clinical practice. 2025.
 
 ^joint first author
