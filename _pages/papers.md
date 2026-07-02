@@ -7,6 +7,10 @@ author_profile: true
 
 ## Publications
 
+**Remfry E**, Reynolds DJ, de Queiroz SM, Social Action For Health, Mathur R, Barnes MR, Thomson A; AI‐Multiply PPIE Group and AI‐Multiply. Using Arts-Based Methods to Involve People Living in Tower Hamlets With Multiple Long-Term Conditions in the Development of Artificial Intelligence Tools in Healthcare Research. Health Expect. 2026 Apr;29(2):e70621. doi: 10.1111/hex.70621.
+
+**Remfry E**, Chaturvedi J, Markham S, Ford E, Ramasawmy M. Co-designing animated videos to explain large language models and their use in healthcare and research. Front Digit Health. 2026 Apr 13;8:1758463. doi: 10.3389/fdgth.2026.1758463.
+
 Reynolds DJ, Mountain S, Bartle V, **Remfry E**, Barnes MR, Reynolds NJ, Thompson A; AI MULTIPLY. Targeting everyday decision makers in research: early career researcher and patient and public involvement and engagement collaboration in an AI-in-healthcare project. Res Involv Engagem. 2025 Aug 19;11(1):100. doi: 10.1186/s40900-025-00753-9.
 
 Thompson A, Bartle V, **Remfry EA**, Reynolds DJ, Barnes MR, Reynolds NJ, Hanratty B. Public and Patient Involvement in Artificial Intelligence and Big Data Healthcare Research: An Exploration of Issues and Challenges Within the AI-Multiply Project. Health Expect. 2025 Dec;28(6):e70490. doi: 10.1111/hex.70490.
@@ -34,9 +38,5 @@ Gold, N., Yau, A., Rigby, B., Dyke, C., **Remfry, E.A.** and Chadborn, T., 2021.
 ## Under review
 
 Henkin, R.^, **Remfry, E.^**, Reynolds, D.J., Clinch, M. and Barnes, M.R., 2024. Investigating Collaborative Data Practices: a Case Study on Artificial Intelligence for Healthcare Research. arXiv preprint arXiv:2311.18424v2 
-
-**Remfry, E.**, Reynolds, D.J., Morgado de Queiroz, S., Social Action for Health, Mathur, R., Barnes, M.r., Thomson, A., AI-MULTIPLY PPIE Group and the AI-MULTIPLY Consortium, 2025. Using arts-based methods to include the perspectives of underrepresented groups in the development of artificial intelligence tools in healthcare research.
-
-**Remfry, E.^**, Chaturvedi, J.^, Markham, S., Ford, E., and Ramasawmy, M. (2025) Co-designing animated videos to explain large language models and their use in healthcare and research.
 
 ^joint first author
