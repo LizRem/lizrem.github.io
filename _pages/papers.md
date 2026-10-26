@@ -7,6 +7,10 @@ author_profile: true
 
 ## Publications
 
+**Remfry, E**., Tomba, G., Barnes, M.R. et al. What influences patients’ perspectives on the fairness of AI decision-making tools in healthcare? A cross sectional survey in the UK. BMC Med Inform Decis Mak 2026. https://doi.org/10.1186/s12911-026-03906-2
+
+**Remfry E**, Conway A, Adatia N, et al. Navigating the regulatory boundary: a sandbox approach to validating scope expansion in LLM-based ambient AI scribes. BMJ Innovations. 2026. doi: 10.1136/bmjinnov-2026-001648
+
 **Remfry E**, Reynolds DJ, de Queiroz SM, Social Action For Health, Mathur R, Barnes MR, Thomson A; AI‐Multiply PPIE Group and AI‐Multiply. Using Arts-Based Methods to Involve People Living in Tower Hamlets With Multiple Long-Term Conditions in the Development of Artificial Intelligence Tools in Healthcare Research. Health Expect. 2026 Apr;29(2):e70621. doi: 10.1111/hex.70621.
 
 **Remfry E**, Chaturvedi J, Markham S, Ford E, Ramasawmy M. Co-designing animated videos to explain large language models and their use in healthcare and research. Front Digit Health. 2026 Apr 13;8:1758463. doi: 10.3389/fdgth.2026.1758463.
