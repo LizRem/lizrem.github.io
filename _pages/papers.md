@@ -11,6 +11,8 @@ author_profile: true
 
 **Remfry E**, Conway A, Adatia N, et al. Navigating the regulatory boundary: a sandbox approach to validating scope expansion in LLM-based ambient AI scribes. BMJ Innovations. 2026. doi: 10.1136/bmjinnov-2026-001648
 
+Henkin R^, **Remfry E**^, Reynolds DJ, Clinch M, Barnes MR. “We’ll have to see how it works”: An interview study to understand collaborative practices in interdisciplinary artificial intelligence and healthcare research. 2026. PLOS ONE 21(7): e0354358. https://doi.org/10.1371/journal.pone.0354358
+
 **Remfry E**, Reynolds DJ, de Queiroz SM, Social Action For Health, Mathur R, Barnes MR, Thomson A; AI‐Multiply PPIE Group and AI‐Multiply. Using Arts-Based Methods to Involve People Living in Tower Hamlets With Multiple Long-Term Conditions in the Development of Artificial Intelligence Tools in Healthcare Research. Health Expect. 2026 Apr;29(2):e70621. doi: 10.1111/hex.70621.
 
 **Remfry E**, Chaturvedi J, Markham S, Ford E, Ramasawmy M. Co-designing animated videos to explain large language models and their use in healthcare and research. Front Digit Health. 2026 Apr 13;8:1758463. doi: 10.3389/fdgth.2026.1758463.
@@ -31,7 +33,7 @@ Gold, N., Yau, A., Rigby, B., Dyke, C., **Remfry, E.A.** and Chadborn, T., 2021.
 
 ## Accepted Conference Papers/Posters
 
-**Elizabeth Remfry**and Rafael Henkin (2025). Interoperability of standardised electronichealthcare records facilitates transfer learning. International Conference on Artificial Intelligence in Healthcare.
+**Elizabeth Remfry** and Rafael Henkin (2025). Interoperability of standardised electronic healthcare records facilitates transfer learning. International Conference on Artificial Intelligence in Healthcare.
 
 Orazumbekova, B.^, **Remfry, E.^**, Henkin, R., Barnes, M. R., and Mathur, R. Sex differences in risk factors for micro- and macro-vascular complications in early and usual onset Type 2 Diabetes. European Association for the Study of Diabetes (EASD). 2025.
 
@@ -43,8 +45,10 @@ Orazumbekova, B.^, **Remfry, E.^**, Henkin, R., Barnes, M. R., and Mathur, R. Se
 
 ## Under review
 
-Henkin, R.^, **Remfry, E.^**, Reynolds, D.J., Clinch, M. and Barnes, M.R., 2024. Investigating Collaborative Data Practices: a Case Study on Artificial Intelligence for Healthcare Research. arXiv preprint arXiv:2311.18424v2 
+**Remfry, E.,** and Henkin, R. (2026). Interoperability of standardised electronic healthcare records facilitates transfer learning of clinical language models.
 
-**Remfry, E.^**, Tomba, G.^, Barnes, M. R., Chakraborti, T., Mitra, R., Banerji, C. R. S., & Greshake Tzovaras, B. 2025. Human-in-the-loop systems are central to patient trust in clinical AI: Patient and public perspectives on the fairness of AI in clinical practice. 2025.
+Reynolds, DJ, **Remfry, E**., Swinglehurst, D., Fudge, N,. Protocol for General Practice Automation and Innovation with AI-enabled ambient scribes (GAIA): a qualitative narrative study of patients' and GPs' experiences.
+
+
 
 ^joint first author
